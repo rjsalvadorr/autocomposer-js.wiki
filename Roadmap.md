@@ -1,6 +1,6 @@
 # Version 1
 The first phase of the autocomposer.
-## Feature List
+## Features
 * Generates a list of melodies that go well with a given chord progression.
 * Shows some information about those melodies, including smoothness, range, and contour.
 * Allows playback for each progression on the browser. Playback includes a simple accompaniment.
@@ -9,7 +9,7 @@ The first phase of the autocomposer.
 
 # Version 2
 This version is all about **counterpoint**.
-## Feature List
+## Features
 * Generates a simple contrapuntal piece from a given chord progression.
 * Provides the option for two to four voices in the pieces.
 
