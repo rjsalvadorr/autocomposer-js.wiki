@@ -17,8 +17,8 @@ This version is all about **counterpoint**.
 * Generates a simple contrapuntal piece from a given chord progression.
     * Provides the option for two to four voices in the pieces.
 * Expanded options.
-    * User can change the range for each voice.
-    * User can change the instrument for each voice.
+    * User can adjust the range for each voice.
+    * User can change the instrument for each voice. (applies to MIDI playback)
 
 ## Implementation Notes
 * For effiency, the algorithm for melody generation may have to be tweaked to veto/discard a melody *as soon as possible*. Basically, as soon as a melody disobeys a musical rule, that melody should be discarded immediately.
