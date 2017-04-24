@@ -5,7 +5,7 @@ The first phase of the autocomposer.
 * Shows some information about those melodies, including smoothness, range, and contour.
 * Allows playback for each progression on the browser. Playback includes a simple accompaniment.
 * Presentable to the public. Good font/colour styling.
-* Mobile presentation is accounted for. (We could make it work, or display a message for mobile users.
+* Mobile presentation is accounted for. (We could make it work, or ditch it. For the latter, just display a message for mobile users)
 
 # Version 2
 This version is all about **counterpoint**.
