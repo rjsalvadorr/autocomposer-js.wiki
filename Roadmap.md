@@ -3,9 +3,13 @@ The first phase of the autocomposer.
 ## Features
 * Generates a list of melodies that go well with a given chord progression.
 * Shows some information about those melodies, including smoothness, range, and contour.
-* Allows playback for each progression on the browser. Playback includes a simple accompaniment.
+* Allows playback for each melody. Playback includes a simple accompaniment for the melody.
+    * BONUS: Allow the user to save this data via MIDI.
 * Presentable to the public. Good font/colour styling.
 * Mobile presentation is accounted for. (We could make it work, or ditch it. For the latter, just display a message for mobile users)
+
+## Implementation Notes
+* Melody playback will be done by MIDI.
 
 # Version 2
 This version is all about **counterpoint**.
