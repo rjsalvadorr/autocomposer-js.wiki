@@ -1,5 +1,5 @@
 # Overview
-The AutoComposer is built mainly using Browserify. My UI for it uses React and Stylus (for CSS).
+The AutoComposer is built mainly using Browserify. RJ's webpage for it uses React and Stylus (for CSS).
 The code is tested using Mocha, and documentation is generated through ESDoc. Currently, the test/build process is kinda manual, using NodeJS scripts in `package.json`.
 
 # Building/Developing
