@@ -12,5 +12,5 @@ The AutoComposer creates small musical snippets that conform to the _best practi
 * Displays metadata about each generated melody.
 
 ## Potential Uses
-* Brainstorming when starting a musical composition.
-* Exploring or studying how harmony and melody interact.
+* Brainstorming when starting or continuing a musical composition.
+* Exploring how melody and harmony work together.
