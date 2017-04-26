@@ -2,7 +2,7 @@
 The first phase of the autocomposer.
 ## Features
 * Generates a list of melodies that go well with a given chord progression.
-    * Shows some information about those melodies, including smoothness, range, and contour.
+    * Shows some information about those melodies, including smoothness and range
 * Allows playback for each melody. Playback includes a simple accompaniment for the melody.
     * BONUS: Allow the user to save this data via MIDI.
 * Presentable to the public. Good font/colour styling.
