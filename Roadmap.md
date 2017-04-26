@@ -3,8 +3,9 @@ The first phase of the autocomposer.
 ## Features
 * Generates a list of melodies that go well with a given chord progression.
     * Shows some information about those melodies, including smoothness and range
+    * **BONUS**: Guitar tablature.
 * Allows playback for each melody. Playback includes a simple accompaniment for the melody.
-    * BONUS: Allow the user to save this data via MIDI.
+    * **BONUS**: Allow the user to save this data via MIDI.
 * Presentable to the public. Good font/colour styling.
     * Mobile presentation is accounted for. (We could make it work, or ditch it. For the latter, just display a message for mobile users)
 
