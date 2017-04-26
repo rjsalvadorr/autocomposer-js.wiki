@@ -6,9 +6,9 @@ The AutoComposer creates small musical snippets that conform to the _best practi
 
 * Writes basic accompaniment for melodies.
 * Can present generated melodies in the following formats:
-    + Musical score
-    + MIDI file
-    + Audio - the program play back the MIDI file thanks to the **Web MIDI API**
+    + **Musical score**
+    + **MIDI file**
+    + **Audio** - the program play back the MIDI file thanks to the *Web MIDI API*
 * Displays metadata about each generated melody.
 
 ## Potential Uses
