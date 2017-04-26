@@ -22,3 +22,4 @@ This version is all about **counterpoint**.
 
 ## Implementation Notes
 * For effiency, the algorithm for melody generation may have to be tweaked to veto/discard a melody *as soon as possible*. Basically, as soon as a melody disobeys a musical rule, that melody should be discarded immediately.
+* Create a class for handling the various voices/instruments in the app. Might make it easier to change those settings. Perhaps you can call it `AutoComposerOrchestra`.
