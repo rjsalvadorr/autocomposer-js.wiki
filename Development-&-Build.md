@@ -5,6 +5,6 @@ The code is tested using Mocha, and documentation is generated through ESDoc. Cu
 # Building/Developing
 Just clone this repo, and run two commands from the root directory when you need to build:
 * `npm test`
-* `npm run build-prod` (or `npm run build-dev` for debugging)
+* `npm run build-public
 
-For testing, just use the web server of your choice to view the files in the `/doc` and `/dist` directories. RJ prefers `http-server` from NPM.
+For testing, just use a web server of your choice to view the files in the `public/` director. `http-server` is a pretty easy to use.
