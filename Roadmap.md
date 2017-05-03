@@ -24,6 +24,6 @@ This version is all about **creating themes**. In classical music, a **theme** c
     + Add a way to change the instrument for each voice. (applies to MIDI playback and download)
 
 ## Implementation Notes
-* We'll need a submodule just for harmony.
+* We'll need a submodule for harmony.
 * For effiency, the algorithm for melody generation may have to be tweaked to veto/discard a melody *as soon as possible*. Basically, as soon as a melody disobeys a musical rule, that melody should be discarded immediately.
 * Create a class for handling the various voices/instruments in the app. Might make it easier to change those settings. Perhaps you can call it `AutoComposerOrchestra` or `AutoComposerBand`.
