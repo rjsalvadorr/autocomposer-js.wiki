@@ -19,7 +19,7 @@ This version is all about **creating themes**. In classical music, a **theme** c
 * Generates musical themes from a given key and theme type.
 * Generates chord progressions
 * Expanded options.
-    + Add a volume control.
+    + Add controls for volume, tempo.
     + Add a way to adjust the range for each voice.
     + Add a way to change the instrument for each voice. (applies to MIDI playback and download)
 
