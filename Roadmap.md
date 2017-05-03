@@ -13,7 +13,8 @@ The first phase of the autocomposer.
 * Melody playback will be done by MIDI.
 
 # Version 2
-This version is all about **creating themes**. In classical music, a _theme_ can be seen as a basic building block for larger musical compositions.
+This version is all about **creating themes**. In classical music, a **theme** can be seen as a basic building block for larger musical compositions.
+
 ## Features
 * Generates musical themes from a given key and theme type.
 * Generates chord progressions
