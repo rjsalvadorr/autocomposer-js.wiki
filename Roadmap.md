@@ -13,14 +13,16 @@ The first phase of the autocomposer.
 * Melody playback will be done by MIDI.
 
 # Version 2
-This version is all about **counterpoint**.
+This version is all about **creating themes**. In classical music, a _theme_ can be seen as a basic building block for larger musical compositions.
 ## Features
-* Generates a simple contrapuntal piece from a given chord progression.
-    * Provides the option for two to four voices in the pieces.
+* Generates musical themes from a given key and theme type.
+* Generates chord progressions
 * Expanded options.
-    * User can adjust the range for each voice.
-    * User can change the instrument for each voice. (applies to MIDI playback)
+    + Add a volume control.
+    + Add a way to adjust the range for each voice.
+    + Add a way to change the instrument for each voice. (applies to MIDI playback and download)
 
 ## Implementation Notes
+* We'll need a submodule just for harmony.
 * For effiency, the algorithm for melody generation may have to be tweaked to veto/discard a melody *as soon as possible*. Basically, as soon as a melody disobeys a musical rule, that melody should be discarded immediately.
-* Create a class for handling the various voices/instruments in the app. Might make it easier to change those settings. Perhaps you can call it `AutoComposerOrchestra`.
+* Create a class for handling the various voices/instruments in the app. Might make it easier to change those settings. Perhaps you can call it `AutoComposerOrchestra` or `AutoComposerBand`.
