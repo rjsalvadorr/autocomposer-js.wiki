@@ -66,6 +66,3 @@ If you're going to use this for a [web app of some sort](https://github.com/rjsa
 ## Potential Uses
 * Brainstorming when starting or continuing a musical composition.
 * Exploring how melody and harmony work together.
-
-## More info
-Check out the [project wiki](https://github.com/rjsalvadorr/autocomposer-js/wiki), since that's updated more often than this file.
