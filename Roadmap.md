@@ -1,4 +1,4 @@
-# Version 1
+# Version 1.1
 The first phase of the autocomposer.
 ## Features
 * Generates a list of melodies that go well with a given chord progression.
@@ -12,7 +12,7 @@ The first phase of the autocomposer.
 ## Implementation Notes
 * Melody playback will be done by MIDI.
 
-# Version 2
+# Version 1.2
 This version is all about **creating themes**. In classical music, a **theme** can be seen as a basic building block for larger musical compositions.
 
 ## Features
